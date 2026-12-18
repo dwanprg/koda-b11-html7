@@ -10,7 +10,7 @@ body {
   padding: 24px;
   display: grid;
   place-items: center;
-  background-color: whitesmoke;
+  background-color: #e2e4e8;
 }
 
 .container {
@@ -23,13 +23,16 @@ body {
 
 .calc {
   width: 100%;
-  background-color: white;
-  border: 8px solid whitesmoke;
-  border-radius: 42px;
+  background-color: #eff1f3;
+  border: 6px solid #f7f8fa;
+  border-radius: 36px;
   padding: 28px 20px 24px;
   display: grid;
   gap: 24px;
-  box-shadow: 0 6px 12px;
+  box-shadow:
+    12px 12px 24px rgba(0, 0, 0, 0.1),
+    -8px -8px 20px rgba(255, 255, 255, 0.8),
+    inset 4px 4px 10px rgba(0, 0, 0, 0.06);
 }
 
 .display {
@@ -39,7 +42,8 @@ body {
   justify-content: end;
   align-items: center;
   font-size: 50px;
-  font-weight: bold;
+  font-weight: 400;
+  color: #333333;
 }
 
 .keys {
@@ -52,24 +56,29 @@ body {
   height: 55px;
   border: none;
   border-radius: 1000px;
-  color: black;
+  background-color: #eff1f3;
+  color: #333333;
   font-size: 20px;
   font-weight: 500;
   cursor: pointer;
   display: grid;
   place-items: center;
-  box-shadow: 0 2px 4px grey
+  box-shadow:
+    4px 4px 10px rgba(0, 0, 0, 0.12),
+    -4px -4px 10px rgba(255, 255, 255, 0.9);
 }
 
 .opt {
-  color: blue;
-  font-size: 20px;
+  color: #2b54c4;
 }
 
 .equal {
-  background-color: blue;
+  background-color: #2b54c4;
   color: white;
   font-size: 24px;
+  box-shadow:
+    4px 4px 12px rgba(43, 84, 196, 0.35),
+    -4px -4px 10px rgba(255, 255, 255, 0.8);
 }
 
 .btn:hover {
