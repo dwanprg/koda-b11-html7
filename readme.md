@@ -35,7 +35,7 @@
 ### Gambar Inspirasi
 
 <p align="center">
-  <img src="./images/calculator.jpg" alt="contoh calculator" width="500">
+  <img src="./images/calculator.jpg" alt="contoh calculator" width="250">
 </p>
 
 ### Hasil Calculator
