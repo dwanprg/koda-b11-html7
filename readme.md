@@ -35,12 +35,12 @@
 ### Gambar Inspirasi
 
 <p align="center">
-  <img src="./images/calculator.jpg" alt="contoh calculator" width="250">
+  <img src="./images/calculator.jpg" alt="contoh calculator" width="200">
 </p>
 
 ### Hasil Calculator
 
 <p align="center">
-  <img src="./images/hasil-calc.gif" alt="hasil calculator" width="500">
+  <img src="./images/hasil-calc.gif" alt="hasil calculator" width="250">
 </p>
 
