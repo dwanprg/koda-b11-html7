@@ -4,6 +4,10 @@
 2. gunakan grid untuk mengatur tata letaknya.
 3. buatkan preview pada readme pada project yang dibuat.
 
+## MINITASK jsDOM
+
+membuat program calculator menjadi interaktif menggunakan jsDOM.
+
 ## Tag HTML yang Dipakai
 
 - `<!DOCTYPE html>` : Menandakan dokumen HTML5.
