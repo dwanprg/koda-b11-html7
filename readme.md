@@ -4,6 +4,11 @@
 2. gunakan grid untuk mengatur tata letaknya.
 3. buatkan preview pada readme pada project yang dibuat.
 
+## MINITASK jsLibrary
+
+1. membuat program calculator dengan menggunakan jQuery.
+2. tanpa menggunakan property dan method jsDOM.
+
 ## Tag HTML yang Dipakai
 
 - `<!DOCTYPE html>` : Menandakan dokumen HTML5.
